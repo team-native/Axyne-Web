@@ -160,6 +160,8 @@ h2[id] { scroll-margin-top: 80px; }
  [data-name="Bars"] [data-name="Container"] { grid-column: 1 / -1; }
  [data-name="Bars"] > div > div { min-width: 100%; order: 3; }
  [data-name="Memory Budget"] > p { white-space: normal; }
+ [data-name="Budget"] [data-name="Table"] > div { padding-left: 16px; padding-right: 16px; gap: 10px; }
+ [data-name="Budget"] [data-name="Table"] p { white-space: normal; flex-shrink: 1; min-width: 0; font-size: 13px; overflow-wrap: anywhere; }
  [data-name="Download CTA"] > p { white-space: normal; text-align: center; }
  [data-name="Download CTA"] > div { flex-wrap: wrap; justify-content: center; }
  [data-name="Content"] > h1 { font-size: 36px; white-space: normal; }
