@@ -93,7 +93,7 @@ export default function MemoryDoc() {
           </div>
           <h2 id="section-2" className="design-190" data-node-id="25:6907">실측 확인</h2>
           <p className="design-210" data-node-id="25:6908">
-            작업 집합(Working Set)을 GetProcessMemoryInfo로 1초마다 읽어 상태 표시줄에 표시하고, 90 MB를 넘으면 경고색으로 바꿉니다.
+            작업 집합(Working Set)을 GetProcessMemoryInfo로 1초마다 읽어 상태 표시줄에 표시하고, 90 MB를 넘으면 경고색으로 바꿉니다. 위 표의 최대치(99 MB)는 탭 6개 · Git 패널 · 터미널 2개를 열어 둔 상태이므로, 그만큼 열어 두면 경고색이 켜집니다. 경고색은 고장이 아니라 "이제 정리할 때"라는 신호이고, 안 쓰는 탭을 닫으면 다시 내려갑니다.
           </p>
         </div>
       </div>
