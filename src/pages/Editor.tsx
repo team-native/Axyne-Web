@@ -55,7 +55,7 @@ export default function Editor() {
               TIP
             </p>
             <p className="design-206" data-node-id="25:6410">
-              열린 문서와 실행 취소 기록이 메모리 예산에서 가장 큰 항목(24 MB)입니다. 안 쓰는 탭은 닫아 두세요.
+              첫 코드 파일을 열 때 텍스트 렌더링 초기화로 약 54 MB가 한 번 늘고, 그다음부터는 큰 파일(290 KB)을 하나 더 열 때마다 약 12 MB씩 늘어납니다. 안 쓰는 탭은 닫아 두세요.
             </p>
           </div>
         </div>

@@ -11,8 +11,8 @@ export default function Home() {
           </p>
         </div>
         <div className="design-5" data-node-id="25:7498">
-          <p className="design-6">메모리 100 MB 이하로</p>
-          <p className="design-7">돌아가는 IDE</p>
+          <p className="design-6">26 MB로 시작하는</p>
+          <p className="design-7">네이티브 IDE</p>
         </div>
         <div className="design-8" data-node-id="25:7499">
           <p className="design-9">웹뷰도, 스크립트 런타임도 없습니다. C와 Scintilla로 만든</p>
@@ -141,9 +141,9 @@ export default function Home() {
       </div>
       <div className="design-42" data-node-id="25:7556" data-name="Stats">
         <div className="design-43" data-node-id="25:7557" data-name="Text stack">
-          <p className="design-44" data-node-id="25:7558">{`< 100 MB`}</p>
+          <p className="design-44" data-node-id="25:7558">26 MB</p>
           <p className="design-45" data-node-id="25:7559">
-            상시 메모리 사용량
+            시작 직후 메모리
           </p>
         </div>
         <div className="design-43" data-node-id="25:7560" data-name="Text stack">
@@ -365,7 +365,7 @@ export default function Home() {
                   ✓
                 </p>
                 <p className="design-65" data-node-id="25:7647">
-                  상시 메모리 100 MB 이하
+                  작업 중 최대 99 MB
                 </p>
               </div>
             </div>
@@ -380,7 +380,7 @@ export default function Home() {
       <div className="design-73" data-node-id="25:7650" data-name="Memory Budget">
         <div className="design-47" data-node-id="25:7651" data-name="Text stack">
           <p className="design-48" data-node-id="25:7652">
-            03 · 메모리 예산
+            03 · 메모리 사용량
           </p>
           <p className="design-49" data-node-id="25:7653">
             다른 IDE 한 창 분량이면 충분합니다
@@ -394,7 +394,7 @@ export default function Home() {
             <div className="design-77" data-node-id="25:7657" data-name="Container">
               <div className="design-78" data-node-id="25:7658" data-name="Shape" />
             </div>
-            <p className="design-79" data-node-id="25:7659">{`< 100 MB`}</p>
+            <p className="design-79" data-node-id="25:7659">최대 99 MB</p>
           </div>
           <div className="design-75" data-node-id="25:7660" data-name="Row">
             <p className="design-76" data-node-id="25:7661">
@@ -420,7 +420,7 @@ export default function Home() {
           </div>
         </div>
         <p className="design-22" data-node-id="25:7670">
-          * Windows 네이티브 기준 · 빈 프로젝트에 파일 20개를 열었을 때의 작업 집합(Working Set) 예시 수치입니다.
+          * Axyne는 탭 6개 · Git 패널 · 터미널 2개를 열어 둔 상태에서 측정한 작업 집합(Working Set)입니다. 비교 대상은 예시 수치입니다.
         </p>
       </div>
       <div className="design-83" data-node-id="25:7671" data-name="Download CTA">

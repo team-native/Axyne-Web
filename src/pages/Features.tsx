@@ -88,14 +88,14 @@ export default function Features() {
           <div className="design-95" data-node-id="25:7725" data-name="Card / 메모리 상한 고정">
             <div className="design-96" data-node-id="25:7726" data-name="Text wrap">
               <p className="design-97" data-node-id="25:7727">
-                100 MB
+                99 MB
               </p>
             </div>
             <p className="design-98" data-node-id="25:7728">
-              메모리 상한 고정
+              실측 최대 메모리
             </p>
             <p className="design-61" data-node-id="25:7729">
-              터미널 스크롤백 줄 수를 제한하고 작업 집합을 상태 표시줄에 실시간으로 보여줍니다.
+              탭 6개 · Git 패널 · 터미널 2개를 열어 둔 상태의 실측치입니다. 작업 집합은 상태 표시줄에서 실시간으로 확인할 수 있습니다.
             </p>
           </div>
         </div>

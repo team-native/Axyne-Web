@@ -84,7 +84,7 @@ export default function MacComplete() {
           </div>
           <div className="design-177" data-node-id="25:7401" data-name="Text stack">
             <a href="/docs/macos" className="design-41" data-node-id="25:7402">설치 문서 보기</a>
-            <a href="/memory-budget" className="design-41" data-node-id="25:7403">메모리 예산 보기</a>
+            <a href="/memory-usage" className="design-41" data-node-id="25:7403">메모리 사용량 보기</a>
             <a href="/" className="design-41" data-node-id="25:7404">홈으로</a>
           </div>
         </div>

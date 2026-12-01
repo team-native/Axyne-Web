@@ -14,7 +14,7 @@ export default function Introduction() {
             소개
           </h1>
           <p className="design-189" data-node-id="25:6230">
-            Axyne는 메모리 100 MB 이하를 목표로 만든 초경량 코드 편집기입니다. Windows에서 Win32 네이티브로 실행됩니다.
+            Axyne는 시작 직후 약 26 MB, 작업 중 최대 99 MB로 동작하는 초경량 코드 편집기입니다. Windows에서 Win32 네이티브로 실행됩니다.
           </p>
           <h2 id="section-1" className="design-190" data-node-id="25:6231">설계 원칙</h2>
           <div className="design-191" data-node-id="25:6232" data-name="Stack">

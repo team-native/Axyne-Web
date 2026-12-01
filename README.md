@@ -15,9 +15,9 @@ Production build: `npm run build`.
 
 ## Pages
 
-Home `/`, features `/features`, memory `/memory-budget`, download `/download`, Windows completion `/download/complete`, macOS completion `/download/complete/macos`, errors `/404` and `/500`.
+Home `/`, features `/features`, memory `/memory-usage`, download `/download`, Windows completion `/download/complete`, macOS completion `/download/complete/macos`, errors `/404` and `/500`.
 
-Documentation: `/docs`, `/docs/windows`, `/docs/macos`, `/docs/editor`, `/docs/search`, `/docs/terminal`, `/docs/settings`, `/docs/theme`, `/docs/shortcuts`, `/docs/memory-budget`, `/docs/rendering`.
+Documentation: `/docs`, `/docs/windows`, `/docs/macos`, `/docs/editor`, `/docs/search`, `/docs/terminal`, `/docs/settings`, `/docs/theme`, `/docs/shortcuts`, `/docs/memory-usage`, `/docs/rendering`.
 
 ## Motion
 
