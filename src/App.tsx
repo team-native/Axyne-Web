@@ -28,6 +28,10 @@ class ErrorBoundary extends Component<{children:ReactNode},{failed:boolean}> {
   static getDerivedStateFromError(){return {failed:true};}
   render(){return this.state.failed?<div className="app"><ServerError/></div>:this.props.children;}
 }
+function RedirectTo({to}:{to:string}){
+  const {search,hash}=useLocation();
+  return <Navigate to={to+search+hash} replace/>;
+}
 function Site(){
   const location=useLocation();
   const navigate=useNavigate();
@@ -62,7 +66,7 @@ function Site(){
   <Route path="/" element={<Home/>}/>
 <Route path="/features" element={<Features/>}/>
 <Route path="/memory-usage" element={<Memory/>}/>
-<Route path="/memory-budget" element={<Navigate to="/memory-usage" replace/>}/>
+<Route path="/memory-budget" element={<RedirectTo to="/memory-usage"/>}/>
 <Route path="/download" element={<Download/>}/>
 <Route path="/download/complete" element={<DownloadComplete/>}/>
 <Route path="/download/complete/macos" element={<MacComplete/>}/>
@@ -78,7 +82,7 @@ function Site(){
 <Route path="/docs/theme" element={<Theme/>}/>
 <Route path="/docs/shortcuts" element={<Shortcuts/>}/>
 <Route path="/docs/memory-usage" element={<MemoryDoc/>}/>
-<Route path="/docs/memory-budget" element={<Navigate to="/docs/memory-usage" replace/>}/>
+<Route path="/docs/memory-budget" element={<RedirectTo to="/docs/memory-usage"/>}/>
 <Route path="/docs/rendering" element={<Rendering/>}/>
   <Route path="/marketplace" element={<Marketplace/>}/>
 <Route path="/marketplace/:pluginId" element={<PluginDetail/>}/>
