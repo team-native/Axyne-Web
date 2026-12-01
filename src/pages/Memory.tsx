@@ -9,7 +9,7 @@ import imgDot6 from "../assets/edd1c.svg";
 
 export default function Memory() {
   return (
-    <div className="design-1" data-node-id="25:7739" data-name="Page / 메모리 예산 / Light">
+    <div className="design-1" data-node-id="25:7739" data-name="Page / 메모리 사용량 / Light">
       <Header />
       <div className="design-90" data-node-id="25:7750" data-name="Page Header">
         <p className="design-91" data-node-id="25:7751">

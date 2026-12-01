@@ -2,16 +2,16 @@ import { Header, Footer, Button, DocSidebar, installerUrl, handleInstallerClick 
 
 export default function MemoryDoc() {
   return (
-    <div className="design-160" data-node-id="25:6827" data-name="Docs / 메모리 예산">
+    <div className="design-160" data-node-id="25:6827" data-name="Docs / 메모리 사용량">
       <Header />
       <div className="design-185" data-node-id="25:6839" data-name="Docs Layout">
         <DocSidebar />
         <div className="design-186" data-node-id="25:6871" data-name="Article">
           <p className="design-187" data-node-id="25:6872">
-            설계 / 메모리 예산
+            설계 / 메모리 사용량
           </p>
           <h1 className="design-188" data-node-id="25:6873">
-            메모리 예산
+            메모리 사용량
           </h1>
           <p className="design-189" data-node-id="25:6874">
             아래는 Axyne 프로세스 자체를 상태별로 측정한 값입니다. 작업 집합(Working Set) 기준이며, 괄호 안은 전용(Private) 메모리입니다.

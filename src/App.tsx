@@ -1,5 +1,5 @@
 import { Component, useEffect, useState, type ReactNode, type MouseEvent } from 'react';
-import { BrowserRouter, Routes, Route, useLocation, useNavigate } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Navigate, useLocation, useNavigate } from 'react-router-dom';
 import { DownloadNotice, startDownload, type Platform } from './components';
 import { usePageMotion } from './usePageMotion';
 import Home from './pages/Home';
@@ -61,7 +61,8 @@ function Site(){
   return <div className="app motion-ready" ref={motionRoot} onClickCapture={onDownloadClick}><div className="scroll-progress" aria-hidden="true"/><Routes>
   <Route path="/" element={<Home/>}/>
 <Route path="/features" element={<Features/>}/>
-<Route path="/memory-budget" element={<Memory/>}/>
+<Route path="/memory-usage" element={<Memory/>}/>
+<Route path="/memory-budget" element={<Navigate to="/memory-usage" replace/>}/>
 <Route path="/download" element={<Download/>}/>
 <Route path="/download/complete" element={<DownloadComplete/>}/>
 <Route path="/download/complete/macos" element={<MacComplete/>}/>
@@ -76,7 +77,8 @@ function Site(){
 <Route path="/docs/settings" element={<Settings/>}/>
 <Route path="/docs/theme" element={<Theme/>}/>
 <Route path="/docs/shortcuts" element={<Shortcuts/>}/>
-<Route path="/docs/memory-budget" element={<MemoryDoc/>}/>
+<Route path="/docs/memory-usage" element={<MemoryDoc/>}/>
+<Route path="/docs/memory-budget" element={<Navigate to="/docs/memory-usage" replace/>}/>
 <Route path="/docs/rendering" element={<Rendering/>}/>
   <Route path="/marketplace" element={<Marketplace/>}/>
 <Route path="/marketplace/:pluginId" element={<PluginDetail/>}/>
